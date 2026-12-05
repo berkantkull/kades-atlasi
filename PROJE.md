@@ -22,7 +22,7 @@ etmek ve belirsizlikleri şeffaf biçimde görünür kılmak.
 
 ## Araştırma Soruları
 
-1. **Güzergâh doğrulama:** Mısır kaynaklarının (Pentaur Şiiri, Rapor/Bulletin,
+1. **Güzergâh doğrulama:** Mısır kaynaklarının (Kadeş Şiiri, Resmî Kayıt/Bulletin,
    tapınak kabartmaları) aktardığı sefer güzergâhı, günümüz coğrafi ve
    arkeolojik verileriyle ne ölçüde uyumludur; hangi noktalar kesin, hangileri
    rekonstrüksiyondur?

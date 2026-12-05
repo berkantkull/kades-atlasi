@@ -1,51 +1,54 @@
 # Kadeş Atlası
 
-**II. Ramses'in MÖ ~1274 Kadeş Seferi — Etkileşimli Dijital Harita (Prototip v0.2)**
+**II. Ramses'in Kadeş Seferine Dijital Bir Bakış — Etkileşimli Dijital Harita (v0.3)**
 
-Kadeş Atlası, tarihi dijital teknolojilerle buluşturan bir **dijital beşeriyat** (digital humanities) projesidir: Mısır kaynaklarının (Pentaur Şiiri, Rapor ve tapınak kabartmaları) izlediği Kadeş sefer güzergâhını etkileşimli bir harita üzerinde sunar.
+Kadeş Atlası, tarihi dijital yöntemlerle buluşturan bir **dijital tarih** projesidir. Mısır kaynaklarına (Kadeş Şiiri, Resmî Kayıt ve tapınak kabartmaları) göre II. Ramses'in ordusu, saltanatının 5. yılında Tjaru sınır kalesinden çıktı ve 30 gün sonra Kadeş'in güneyine ulaştı. Atlas, bu 30 günün güzergâhın hangi kesiminde nasıl geçtiğini ve seferden Mısır–Hitit barış antlaşmasına uzanan süreci harita üzerinde gösterir.
 
-Proje üç modül olarak tasarlanmıştır; bu depo **1. Modül — Etkileşimli Sefer Haritası**'nın prototipini içerir:
-
-1. **Etkileşimli sefer haritası + zaman çizelgesi** (bu depo)
-2. Kaynak veri tabanı — çeviriler, kişi/yer/kavram etiketleri *(planlanan)*
-3. Geç Tunç Çağı diplomasi ağının görselleştirilmesi *(planlanan)*
+Yayındaki sürüm: https://berkantkull.github.io/kades-atlasi/
 
 ## Çalıştırma
 
-Kurulum gerektirmez: `index.html` dosyasını çift tıklayıp tarayıcıda açın.
-(Yalnızca Leaflet kütüphanesi ve harita karoları CDN'den geldiği için internet bağlantısı gerekir.)
+Kurulum gerektirmez: `index.html` dosyasını tarayıcıda açın.
+(Leaflet kütüphanesi ve harita karoları CDN'den geldiği için internet bağlantısı gerekir.)
 
-## v0.2 Özellikleri
+## v0.3 Özellikleri
 
-- **9 sefer etabı**: Pi-Ramesses → Tjaru/Sile → Sina kuyuları → Gazze → Yafa → Sayda → Bekaa → Şabtuna → Kadeş; dikey zaman çizelgesi ve açıklama balonları
-- **Muharebe günü katmanı**: sahte istihbarat, Hitit taarruzu (2.500 savaş arabası), Ramses'in karşı taarruzu, Ne'arin birliklerinin varışı, Halep yanılgısı
-- **Siyasi harita katmanı**: Mısır ve Hatti etki alanları (şematik; Kaşka ve Assur hariç, Arzawa vassal kuşağı dahil), Amurru çekişme bölgesi
-- **Başkentler**: Pi-Ramesses ve Hattuşaş — panelde ayrı bölüm, haritada nabız animasyonlu yıldız iğneler
-- **İki görünüm düğmesi**: Sefer Görünümü / İmparatorluk Görünümü (tek tıkla iki devleti ve başkentleri kadraja alır)
-- **Arayüz**: koyu "müze panosu" teması, koyu harita kontrolleri, sefer çizgisinde ışıma efekti, vinyet
-- **3 altyapı seçeneği**: uydu / arazi / sokak haritası
-- Kenar çubuğundan etaba tıklayınca haritaya uçuş ve balon açma
+- **30 günlük takvim**: Tjaru'dan çıkış (Şemu 2. ay 9. gün) ve Kadeş'e varış (3. ay 9. gün), kaynak atıflarıyla; Breasted (1903) ortalamasına dayanan ön hesap
+- **Güzergâh kesimleri**: Horus Yolu (Tjaru–Gazze), kıyı ovası, iç kesim ve vadi–Kadeş; her kesim ayrı renkte ve açıklamalı. Kesimlerin uzunluk, eğim ve süreleri henüz hesaplanmamıştır
+- **III. Thutmose karşılaştırması**: Megiddo seferinin kayıtlı etap süreleri (Tjaru–Gazze 9–10 gün, Gazze–Yehem 11 gün)
+- **Seferden barışa zaman çizelgesi**: 5. yıl (sefer ve muharebe) → 21. yıl (MÖ ~1259, Mısır–Hitit barış antlaşması)
+- **9 sefer etabı** ve **muharebe günü katmanı** (sahte istihbarat, Hitit taarruzu, Re tümeni, Ramses'in karşı taarruzu, Ne'arin birlikleri, Halep yanılgısı)
+- **Siyasi harita katmanı**: Mısır ve Hatti etki alanları ile Amurru çekişme bölgesi (şematik)
+- **Kaynak satırları**: etap, olay ve kesim balonlarında atıf (Breasted'in paragraf numaralarıyla, ör. "par. 307")
+- Görünüm düğmeleri (Sefer / Muharebe / İmparatorluk), 3 altyapı seçeneği (uydu / arazi / sokak)
 
 ## Teknoloji
 
-Tek dosyalık statik uygulama: Leaflet 1.9.4 (CDN), vanilla HTML/CSS/JS. Kurulum, derleme veya sunucu yok.
+Tek dosyalık statik uygulama: Leaflet 1.9.4 (CDN), HTML/CSS/JS. Kurulum, derleme veya sunucu yok.
 
 ## Kaynaklar
 
-- Pentaur Şiiri (*Poem of Pentaur*), Rapor (*Bulletin*) ve Kadeş kabartmaları: Ebu Simbel, Karnak, Luksor, Ramesseum, Abydos
-- J. H. Breasted, *Ancient Records of Egypt*, Cilt II (Chicago, 1906) — telifsiz çeviri tabanı
-- Ayrıntılı akademik kaynakça, proje ilerledikçe eklenecektir.
+- Breasted, J. H. 1903. *The Battle of Kadesh: A Study in the Earliest Known Military Strategy*. Chicago: University of Chicago Press.
+- Breasted, J. H. 1906a. *Ancient Records of Egypt, Vol. III: The Nineteenth Dynasty*. Chicago: University of Chicago Press. (Kadeş metinleri: par. 298–351; barış antlaşması: par. 367–391)
+- Breasted, J. H. 1906b. *Ancient Records of Egypt, Vol. II: The Eighteenth Dynasty*. Chicago: University of Chicago Press. (III. Thutmose: par. 415–419)
+- Bryce, T. 2005. *The Kingdom of the Hittites*. Oxford: Oxford University Press.
+- Edel, E. 1997. *Der Vertrag zwischen Ramses II. von Ägypten und Ḫattušili III. von Ḫatti*. Berlin: Gebr. Mann.
+- Katzenstein, H. J. 1982. "Gaza in the Egyptian Texts of the New Kingdom", *Journal of the American Oriental Society*, 102 (1), 111-113.
+- Morris, E. F. 2005. *The Architecture of Imperialism*. Leiden: Brill.
+- Obsomer, C. 2016. "La bataille de Qadech de Ramsès II". *De la Nubie à Qadech*, 81-170. Bruxelles: Safran.
+- Tobler, W. 1993. *Three Presentations on Geographical Analysis and Modeling* (NCGIA Technical Report 93-1).
 
 ## Bilimsel Not
 
-Koordinatlar **temsilîdir**; Gazze'nin kuzeyindeki güzergâh, kaynaklardaki etap adlarından hareketle yapılan akademik **rekonstrüksiyondur** (kıyı hattı + Bekaa Vadisi). "≈ yaklaşık konum" etiketli noktalar, konumu özellikle tartışmalı olanlardır. Siyasi alanlar (Mısır, Hatti, Amurru) kesin sınır değil, yaklaşık **etki alanlarıdır**. Güzergâh doğrulaması danışman hocayla birlikte yürütülmektedir.
+Koordinatlar **temsilidir**. Kaynaklarda adı geçen duraklar Tjaru, Sedir Vadisi'ndeki Ramses kenti, Şabtuna ve Kadeş'tir; Gazze'nin kuzeyindeki güzergâh ikincil literatüre dayanan **rekonstrüksiyondur**. "≈ yaklaşık konum" etiketli noktaların yeri özellikle tartışmalıdır. Siyasi alanlar kesin sınır değil, yaklaşık **etki alanlarıdır**. Ön hesaplar kaynaklardaki ortalamalara dayanır; kesim bazlı sonuçlar henüz hesaplanmamıştır.
 
 ## Yol Haritası
 
-- [ ] v0.2 — Zaman kaydırıcısı (Shemu 1/9 → 3/9 sefer takvimi animasyonu)
-- [ ] v0.2 — Kaynak metin balonları (Pentaur Şiiri pasajları)
-- [ ] Modül 2 — Kaynak veri tabanı (etiketli çeviriler)
-- [ ] Modül 3 — Diplomasi ağı görselleştirmesi
+- [ ] Kesimlerin uzunluk ve eğimlerinin SRTM yükselti verisinden çıkarılması
+- [ ] Tobler yürüyüş fonksiyonu ve III. Thutmose kalibrasyonuyla kesim sürelerinin hesaplanması
+- [ ] En düşük maliyetli yol karşılaştırması
+- [ ] Kesim bazlı etkileşimli sefer hesaplayıcısı
+- [ ] Açık veri tablosu (duraklar, kesimler, eğimler, hızlar)
 
 ## Lisans
 
