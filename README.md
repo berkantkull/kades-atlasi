@@ -40,7 +40,7 @@ Tek dosyalık statik uygulama: Leaflet 1.9.4 (CDN), HTML/CSS/JS. Kurulum, derlem
 
 ## Bilimsel Not
 
-Koordinatlar **temsilidir**. Kaynaklarda adı geçen duraklar Tjaru, Sedir Vadisi'ndeki Ramses kenti, Şabtuna ve Kadeş'tir; Gazze'nin kuzeyindeki güzergâh ikincil literatüre dayanan **rekonstrüksiyondur**. "≈ yaklaşık konum" etiketli noktaların yeri özellikle tartışmalıdır. Siyasi alanlar kesin sınır değil, yaklaşık **etki alanlarıdır**. Ön hesaplar kaynaklardaki ortalamalara dayanır; kesim bazlı sonuçlar henüz hesaplanmamıştır.
+Koordinatlar **temsilidir**. Kaynaklarda adı geçen duraklar Tjaru, Ramses'in adını taşıyan ve sedirle anılan kent (yeri bilinmiyor), Şabtuna ve Kadeş'tir; Gazze'nin kuzeyindeki güzergâh ikincil literatüre dayanan **rekonstrüksiyondur**. "≈ yaklaşık konum" etiketli noktaların yeri özellikle tartışmalıdır. Siyasi alanlar kesin sınır değil, yaklaşık **etki alanlarıdır**. Ön hesaplar kaynaklardaki ortalamalara dayanır; kesim bazlı sonuçlar henüz hesaplanmamıştır.
 
 ## Yol Haritası
 

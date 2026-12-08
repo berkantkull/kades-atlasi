@@ -268,7 +268,7 @@
 
   <div class="dipnot">
     <p>Sürüm 0.3. Koordinatlar temsilidir. Kaynaklarda adı geçen duraklar Tjaru,
-    Sedir Vadisi'ndeki Ramses kenti, Şabtuna ve Kadeş'tir; Gazze'nin kuzeyindeki
+    Ramses'in adını taşıyan ve sedirle anılan kent, Şabtuna ve Kadeş'tir; Gazze'nin kuzeyindeki
     güzergâh ikincil literatüre dayanan rekonstrüksiyondur. Siyasi alanlar kesin
     sınır değil, yaklaşık etki alanlarıdır. Kesimlerin uzunluk, eğim ve süreleri
     henüz hesaplanmamıştır.</p>
@@ -327,14 +327,14 @@ const ETAPLAR = [
   {
     ad:"Bekaa Geçişi", lat:34.008, lng:36.204, yaklasik:true,
     not:"İç kesim: Orontes havzasına giriş",
-    aciklama:"Lübnan ile Anti-Lübnan dağ sıraları arasındaki vadi. Kaynakta adı geçen 'Sedir Vadisi'ndeki Ramses kenti' bu kuzeye yürüyüş sırasında anılır; yeri bilinmemektedir.",
+    aciklama:"Lübnan ile Anti-Lübnan dağ sıraları arasındaki vadi. Kadeş Şiiri, Tjaru'dan 'birçok gün sonra' ordunun Ramses'in adını taşıyan, sedirle anılan bir kente vardığını söyler; metin burada boşlukludur ve kentin yeri bilinmemektedir. 'Sedir Vadisi' okuması Breasted'de geçmez.",
     kaynak:"Kadeş Şiiri; Breasted, 1906a, par. 308"
   },
   {
     ad:"Şabtuna Geçidi", lat:34.485, lng:36.520, yaklasik:true,
     not:"Orontes geçidi: Kadeş'in ~12 km güneyi",
-    aciklama:"Kadeş'in yaklaşık 7,5 mil (~12 km) güneyindeki Şabtuna'da iki Şasu göçebesi, Hitit kralının uzakta olduğunu söyledi. Re tümeni nehri burada geçerken saldırıya uğradı.",
-    kaynak:"Breasted, 1906a, par. 298, 310, 319–320"
+    aciklama:"Breasted'e göre Kadeş'in yaklaşık 7,5 mil (~12 km) güneyinde, sonraki adı Ribla olan kasaba. Ramses burada iki Şasu göçebesinden Hitit kralının uzakta olduğunu duydu. Amon ve ardından Re tümeni Orontes'i Şabtuna'nın güneyindeki geçitten geçti; Re tümeni geçitten sonra Kadeş'e doğru yürürken saldırıya uğradı.",
+    kaynak:"Breasted, 1906a, par. 298, 310–311, 319"
   },
   {
     ad:"Kadeş (Tell Nebi Mend)", lat:34.561, lng:36.529,
@@ -351,9 +351,9 @@ const OLAYLAR = [
     kaynak:"Resmî Kayıt; Breasted, 1906a, par. 319–320"
   },
   {
-    ad:"Hitit taarruzu: 2.500 savaş arabası", lat:34.565, lng:36.585,
+    ad:"Hitit taarruzu", lat:34.565, lng:36.585,
     aciklama:"Hitit savaş arabaları Orontes'i geçti, nehri geçmekte olan Re tümenini dağıttı ve Amon kampına bindirdi.",
-    kaynak:"Kadeş Şiiri; Breasted, 1906a, par. 310"
+    kaynak:"Kadeş Şiiri; Breasted, 1906a, par. 311–312"
   },
   {
     ad:"Ramses'in karşı taarruzu", lat:34.573, lng:36.492,
@@ -493,8 +493,8 @@ const KESIMLER = [
   {
     ad:"4. Vadi–Kadeş (Bekaa → Kadeş)", kisa:"Orontes havzası · Re tümeninin pusuya düşmesi",
     bas:6, son:8, renk:'#c0392b', otuz:true,
-    aciklama:"Bekaa'dan Orontes havzasına iniş ve Kadeş'e yaklaşma. Re tümeni, Kadeş'in yaklaşık 7,5 mil (~12 km) güneyindeki Şabtuna'da nehri geçerken saldırıya uğradı.",
-    kaynak:"Breasted, 1906a, par. 298, 310"
+    aciklama:"Bekaa'dan Orontes havzasına iniş ve Kadeş'e yaklaşma. Re tümeni, Breasted'e göre Kadeş'in yaklaşık 7,5 mil (~12 km) güneyindeki Şabtuna'da nehri geçti ve Kadeş'e doğru yürürken saldırıya uğradı.",
+    kaynak:"Breasted, 1906a, par. 298, 310–311"
   }
 ];
 
@@ -555,7 +555,7 @@ const hititTarruzHatti = [
 ];
 L.polyline(hititTarruzHatti, { color:'#ffffff', weight:8, opacity:.5, interactive:false }).addTo(olayKatmani);
 L.polyline(hititTarruzHatti, { color:'#1d4f91', weight:4, dashArray:'6 6', opacity:.95 })
-  .bindPopup('<h3>Hitit taarruzu: 2.500 savaş arabası</h3>Hitit savaş arabaları Orontes\'i geçti, nehri geçmekte olan Re tümenini dağıttı ve kuzeye dönüp Amon kampına bindirdi. Çizgi şematiktir.' + kaynakSatiri('Kadeş Şiiri; Breasted, 1906a, par. 310'))
+  .bindPopup('<h3>Hitit taarruzu</h3>Hitit savaş arabaları Kadeş\'in güney yanından çıktı, Şabtuna geçidini aşıp Kadeş\'e doğru yürüyen Re tümenini ortasından kesti ve kuzeye dönüp Amon kampına bindirdi. Ardından 2.500 savaş arabası Ramses\'i çevirdi. Çizgi şematiktir.' + kaynakSatiri('Kadeş Şiiri; Breasted, 1906a, par. 311–312'))
   .addTo(olayKatmani);
 L.marker([34.571, 36.487], {
   interactive:false, keyboard:false,
